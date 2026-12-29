@@ -18,7 +18,7 @@
 import { ref, onMounted } from 'vue'
 import axios from 'axios'
 import { getAuthHeader } from '@/utils/auth'
-import AlbumView from './Albums/AlbumView.vue'
+import AlbumView from './Albums/Album/AlbumView.vue'
 
 
 const albums = ref([])
